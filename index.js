@@ -5,7 +5,7 @@ const leafLayers = document.querySelectorAll(".leaf-layer");
 
 if (!prefersReducedMotion) {
     leafLayers.forEach((leafLayer) => {
-        for (let index = 0; index < 20; index += 1) {
+        for (let index = 0; index < 5; index += 1) {
             const leaf = document.createElement("span");
             const fallDuration = 8 + Math.random() * 8;
 
@@ -76,7 +76,7 @@ if (portfolioCarousel) {
 
 if (headerText) {
     
-    const message = Array.from("Olive's website...");
+    const message = Array.from("Olivia D. Sabido");
     const typeDelay = 100;
     const repeatDelay = 10_000;
 
@@ -107,6 +107,7 @@ if (headerText) {
 
 const parallaxBackground = document.querySelector(".parallax-background");
 const parallaxStarFields = document.querySelectorAll(".parallax-star-field");
+const creativesSection = document.querySelector("#creatives");
 
 if (parallaxBackground) {
     let updateScheduled = false;
@@ -126,6 +127,13 @@ if (parallaxBackground) {
             parallaxStarFields.forEach((starField) => {
                 starField.style.setProperty("--star-parallax-y", `${window.scrollY * 0.18}px`);
             });
+
+            if (creativesSection) {
+                const rect = creativesSection.getBoundingClientRect();
+                const travel = rect.height + window.innerHeight;
+                const creativesProgress = Math.max(0, Math.min((window.innerHeight - rect.top) / travel, 1));
+                creativesSection.style.setProperty("--creatives-parallax-y", `${(creativesProgress - 0.5) * 80}px`);
+            }
         }
     };
 

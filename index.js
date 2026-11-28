@@ -108,6 +108,7 @@ if (headerText) {
 const parallaxBackground = document.querySelector(".parallax-background");
 const parallaxStarFields = document.querySelectorAll(".parallax-star-field");
 const creativesSection = document.querySelector("#creatives");
+const contactsSection = document.querySelector("#contacts");
 
 if (parallaxBackground) {
     let updateScheduled = false;
@@ -133,6 +134,13 @@ if (parallaxBackground) {
                 const travel = rect.height + window.innerHeight;
                 const creativesProgress = Math.max(0, Math.min((window.innerHeight - rect.top) / travel, 1));
                 creativesSection.style.setProperty("--creatives-parallax-y", `${(creativesProgress - 0.5) * 80}px`);
+            }
+
+            if (contactsSection) {
+                const rect = contactsSection.getBoundingClientRect();
+                const travel = rect.height + window.innerHeight;
+                const contactsProgress = Math.max(0, Math.min((window.innerHeight - rect.top) / travel, 1));
+                contactsSection.style.setProperty("--contacts-parallax-y", `${(contactsProgress - 0.5) * 80}px`);
             }
         }
     };

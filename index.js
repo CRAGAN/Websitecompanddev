@@ -301,3 +301,36 @@ if (parallaxBackground) {
     window.addEventListener("load", scheduleParallaxUpdate, { once: true });
     updateParallax();
 }
+
+if (!prefersReducedMotion && window.matchMedia("(pointer: fine)").matches) {
+    let lastSparkleTime = 0;
+    let lastSparkleX = 0;
+    let lastSparkleY = 0;
+
+    window.addEventListener("pointermove", (event) => {
+        const now = performance.now();
+        if (now - lastSparkleTime < 55) {
+            return;
+        }
+        const deltaX = event.clientX - lastSparkleX;
+        const deltaY = event.clientY - lastSparkleY;
+        if (Math.sqrt(deltaX * deltaX + deltaY * deltaY) < 6) {
+            return;
+        }
+        lastSparkleTime = now;
+        lastSparkleX = event.clientX;
+        lastSparkleY = event.clientY;
+
+        const colors = ["#fffbd8", "#fff4a3", "#d9d8ff", "#a9c8ff", "#f2d5ff"];
+        const sparkle = document.createElement("div");
+        sparkle.className = "mouse-sparkle";
+        sparkle.textContent = "✦";
+        sparkle.style.left = `${event.clientX + Math.random() * 24 - 12}px`;
+        sparkle.style.top = `${event.clientY + Math.random() * 24 - 12}px`;
+        sparkle.style.fontSize = `${16 + Math.random() * 14}px`;
+        sparkle.style.color = colors[Math.floor(Math.random() * colors.length)];
+        document.body.appendChild(sparkle);
+
+        window.setTimeout(() => sparkle.remove(), 1700);
+    }, { passive: true });
+}

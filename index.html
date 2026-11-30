@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Olivia Sabido</title>
+    <script>document.documentElement.classList.add("intro-pending");</script>
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -64,7 +65,7 @@
     </svg>
 
     <main class="page-content">
-    <section id="home">
+    <section id="home" tabindex="-1">
         <div class="parallax-background" aria-hidden="true"></div>
         
         <div class="header" style="padding-top: 17%; padding-bottom: 10%;" role="heading" aria-level="1">
@@ -176,7 +177,6 @@
         
     </section>
     <section id="portfolio" aria-labelledby="portfolio-title">
-        <div class="leaf-layer" aria-hidden="true"></div>
         <div class="parallax-star-field parallax-star-field-portfolio" aria-hidden="true">
             <span class="parallax-glyph portfolio-trail-one">✦</span>
             <span class="parallax-glyph portfolio-trail-two">✦</span>
@@ -192,8 +192,8 @@
                 <p class="portfolio-eyebrow">MY CREATIVE WORK</p>
                 <h2 id="portfolio-title" style="animation: squiggly-anim 0.5s linear infinite;">PORTFOLIO</h2>
                 <div class="carousel" mask>
-                    <article>
-                        <img src="west end.gif" alt="West-End Galaxy Gals artwork">
+                    <article tabindex="0">
+                        <img src="west-end-poster.jpg" data-poster="west-end-poster.jpg" data-animated-src="west end.gif" alt="West-End Galaxy Gals artwork" loading="lazy" decoding="async">
                         <h2>West-End Galaxy Gals</h2>
                         <div>
                             <p>I made the Sprites, UI, and Programmed most of the output.</p>
@@ -201,8 +201,8 @@
                         </div>
                     </article>
 
-                    <article>
-                        <img src="deadontheline.gif" alt="Deadline on the Line artwork">
+                    <article tabindex="0">
+                        <img src="deadontheline-poster.jpg" data-poster="deadontheline-poster.jpg" data-animated-src="deadontheline.gif" alt="Deadline on the Line artwork" loading="lazy" decoding="async">
                         <h2>Deadline on the Line</h2>
                         <div>
                             <p>I worked on the sprites, CGS, and main code here!</p>
@@ -211,7 +211,7 @@
                     </article>
 
                     <article>
-                        <img src="Roadless.png" alt="The Roadless Travelled artwork">
+                        <img src="Roadless.png" alt="The Roadless Travelled artwork" loading="lazy" decoding="async">
                         <h2>The Roadless Travelled</h2>
                         <div>
                             <p>I helped conceptualize and lead the project.</p>
@@ -220,7 +220,7 @@
                     </article>
 
                     <article>
-                        <img src="Party.png" alt="Party Crashers artwork">
+                        <img src="Party.png" alt="Party Crashers artwork" loading="lazy" decoding="async">
                         <h2>Party Crashers</h2>
                         <div>
                             <p>A game I coded alone done in a week with a team of five people.</p>
@@ -228,8 +228,8 @@
                         </div>
                     </article>
 
-                    <article>
-                        <img src="projectmiro.gif" alt="Project Miro artwork">
+                    <article tabindex="0">
+                        <img src="projectmiro-poster.jpg" data-poster="projectmiro-poster.jpg" data-animated-src="projectmiro.gif" alt="Project Miro artwork" loading="lazy" decoding="async">
                         <h2>Project Miro: It's for research we swear!</h2>
                         <div>
                             <p>I worked on the UI, concepted the story and design.</p>
@@ -237,8 +237,8 @@
                         </div>
                     </article>
 
-                    <article>
-                        <img src="tilloursocial.gif" alt="Till Our Social Deaths Do Us Part artwork">
+                    <article tabindex="0">
+                        <img src="tilloursocial-poster.jpg" data-poster="tilloursocial-poster.jpg" data-animated-src="tilloursocial.gif" alt="Till Our Social Deaths Do Us Part artwork" loading="lazy" decoding="async">
                         <h2>Till Our Social Deaths Do Us Part</h2>
                         <div>
                             <p>Head Programmer and Co-Project Lead for this game.</p>
@@ -269,22 +269,22 @@
                 <div class="portfolio-eyebrow">MY CREATIVE WORKS FOR SELF-DEV</div>
 
                 <div class="creative-work-grid">
-                    <article class="creative-work-card">
-                        <div class="creative-work-icon" aria-hidden="true">PDF</div>
+                    <article class="creative-work-card creative-work-card-image">
+                        <img src="strengthpic.png" alt="My career goals">
                         <h3>Career Goals</h3>
                         <p>Self-development reflection and career goals.</p>
                         <a href="SELF DEV (1).pdf" target="_blank" rel="noopener noreferrer">View PDF</a>
                     </article>
 
-                    <article class="creative-work-card">
-                        <div class="creative-work-icon" aria-hidden="true">PDF</div>
+                    <article class="creative-work-card creative-work-card-image">
+                        <img src="business.png" alt="My business card">
                         <h3>Business Card</h3>
                         <p>My personal business card design.</p>
                         <a href="my business card(better version) (1).pdf" target="_blank" rel="noopener noreferrer">View PDF</a>
                     </article>
 
-                    <article class="creative-work-card">
-                        <div class="creative-work-icon" aria-hidden="true">PPTX</div>
+                    <article class="creative-work-card creative-work-card-image">
+                        <img src="plan1.png" alt="Habit Tracking Plan 2">
                         <h3>Habit Tracker Plan 1</h3>
                         <p>Habit tracker progress report presentation.</p>
                         <a href="habit_tracker_progress_report.pptx" download>Download PPTX</a>
@@ -297,11 +297,17 @@
                         <a href="strengths.png" target="_blank" rel="noopener noreferrer">View Image</a>
                     </article>
 
-                    <article class="creative-work-card">
-                        <div class="creative-work-icon" aria-hidden="true">PDF</div>
+                    <article class="creative-work-card creative-work-card-image">
+                        <img src="plan2.png" alt="Habit Tracking Plan 2">
                         <h3>Habit Tracker Plan 2</h3>
                         <p>Creative progress report for my habit tracker.</p>
                         <a href="habit_tracker_creative_progress_report.pdf" target="_blank" rel="noopener noreferrer">View PDF</a>
+                    </article>
+                    <article class="creative-work-card creative-work-card-image">
+                        <img src="selfdevpost.png" alt="My poster">
+                        <h3>This is Me</h3>
+                        <p>Creative Poster for Self-Dev</p>
+                        <a href="Don’t forget.png" target="_blank" rel="noopener noreferrer">View Image</a>
                     </article>
                 </div>
             </div>
@@ -405,7 +411,7 @@
     </section>
     </main>
 
-    <footer class="site-footer" style="margin-top: -10px;">
+    <footer class="site-footer">
         <div class="footer-content">
             <div class="footer-brand">
                 <h2>Olivia Sabido</h2>
@@ -431,6 +437,31 @@
             <a href="#home">Back to top &#8593;</a>
         </div>
     </footer>
+
+    <dialog class="site-intro" aria-label="Olivia Sabido portfolio introduction">
+        <div class="site-intro-content">
+            <div class="site-intro-copy" aria-hidden="true">
+                <p class="site-intro-name"></p>
+                <p class="site-intro-welcome">Welcome to my website</p>
+            </div>
+            <button class="site-intro-start" type="button" autofocus>Start intro</button>
+            <button class="site-intro-skip" type="button">Skip intro</button>
+        </div>
+    </dialog>
+
+    <div class="music-player" role="group" aria-label="Music player">
+        <button class="music-player-toggle" type="button" aria-label="Play Can I Sit With You by me! <3">
+            <span class="music-player-play" aria-hidden="true">&#9654;</span>
+            <span class="music-player-pause" aria-hidden="true">&#10074;&#10074;</span>
+        </button>
+        <span class="music-player-title">Can I Sit With You by me :]</span>
+        <span class="music-player-status" aria-live="polite"></span>
+        <audio
+            class="music-player-audio"
+            src="can_I_sit_with_you%20(1).wav"
+            preload="none"
+        ></audio>
+    </div>
 
     <script src="index.js">
 

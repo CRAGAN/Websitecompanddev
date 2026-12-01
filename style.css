@@ -82,12 +82,12 @@ body,
 }
 .creatives-wave2 {
     position: absolute;
-    top: calc(clamp(160px, 10vw, 320px) * -1);
+    top: calc(clamp(60px, 10vw, 32px) * -1);
     left: 0;
     z-index: 4;
     display: block;
     width: 100%;
-    height: clamp(100px, 300vw, 30px);
+    height: clamp(10px, 20vw, 20px);
     margin: 0;
     pointer-events: none;
     inset: 0px 0px;
@@ -1474,9 +1474,7 @@ html.intro-pending .site-intro:not([open]) {
     z-index: 4;
     display: block;
     width: 100%;
-    height: clamp(200px, 320vw, 30px);
-    
-    
+    height: 200px;
     pointer-events: none;
     inset: 0px 0px;
 }
@@ -1930,6 +1928,15 @@ html.intro-pending .site-intro:not([open]) {
     .contacts-background {
         min-height: 0;
         padding-bottom: 48px;
+    }
+
+    .contacts-wave,
+    .contacts-wave2 {
+        height: clamp(80px, 23vw, 180px);
+    }
+
+    .contacts-wave {
+        top: calc(clamp(80px, 23vw, 180px) * -1);
     }
 
     #contacts-title {
